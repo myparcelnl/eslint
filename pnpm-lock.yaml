@@ -303,7 +303,7 @@ importers:
         specifier: 1 - 8
         version: 8.9.0(eslint@8.46.0(supports-color@7.2.0))
       eslint-plugin-prettier:
-        specifier: 1 - 4
+        specifier: 1 - 6
         version: 4.2.1(eslint-config-prettier@8.9.0(eslint@8.46.0(supports-color@7.2.0)))(eslint@8.46.0(supports-color@7.2.0))(prettier@3.9.10)
       prettier:
         specifier: '>= 2'
