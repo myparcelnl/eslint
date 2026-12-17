@@ -1,3 +1,10 @@
+## 1.4.3 (2026-12-17)
+
+### 🧱 Updated Dependencies
+
+- Updated @myparcel-dev/eslint-config-typescript-vue to 1.4.2
+- Updated @myparcel-dev/eslint-config-prettier to 1.5.0
+
 ## 1.4.2 (2026-11-11)
 
 ### 🧱 Updated Dependencies

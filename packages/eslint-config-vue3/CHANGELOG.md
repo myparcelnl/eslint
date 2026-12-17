@@ -1,3 +1,9 @@
+## 1.4.2 (2026-12-17)
+
+### 🧱 Updated Dependencies
+
+- Updated @myparcel-dev/eslint-config-vue2 to 1.4.2
+
 ## 1.4.1 (2026-11-11)
 
 ### 🧱 Updated Dependencies

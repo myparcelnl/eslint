@@ -1,3 +1,9 @@
+## 1.5.0 (2026-12-17)
+
+### 🚀 Features
+
+- **eslint-config-prettier:** allow eslint-config-prettier v9 and v10 ([#33](https://github.com/myparcelnl/eslint/pull/33))
+
 # Changelog
 
 <!-- MONODEPLOY:BELOW -->

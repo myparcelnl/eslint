@@ -1,3 +1,9 @@
+## 1.4.2 (2026-12-17)
+
+### 🚀 Features
+
+- **eslint-config-prettier:** allow eslint-config-prettier v9 and v10 ([#33](https://github.com/myparcelnl/eslint/pull/33))
+
 ## 1.4.1 (2026-11-11)
 
 This was a version bump only for @myparcel-dev/eslint-config to align it with other projects, there were no code changes.
